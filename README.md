@@ -31,9 +31,9 @@ For the CIFAR-10 experiments, a GPU accelerator is recommended because training 
 
 ## Dataset
 
-[CIFAR-10 dataset]([https://drive.google.com/file/d/1AySprnuH21xDquyIBLnzaaIhYt07F8OK/view?usp=sharing](https://www.kaggle.com/datasets/pankrzysiu/cifar10-python))
+[CIFAR-10 dataset][https://drive.google.com/file/d/1AySprnuH21xDquyIBLnzaaIhYt07F8OK/view?usp=sharing](https://www.kaggle.com/datasets/pankrzysiu/cifar10-python)
 
-[MNIST dataset]([https://drive.google.com/file/d/1TaRIg5zXSTisSU7ukpOMRdKxn-HLXttb/view?usp=drive_link](https://www.kaggle.com/datasets/hojjatk/mnist-dataset))
+[MNIST dataset][https://drive.google.com/file/d/1TaRIg5zXSTisSU7ukpOMRdKxn-HLXttb/view?usp=drive_link](https://www.kaggle.com/datasets/hojjatk/mnist-dataset)
 ## Outputs
 
 The notebooks generate model checkpoints, training curves, reconstruction visualisations, generated image samples, and evaluation metrics such as accuracy, PSNR, and FID where applicable.
